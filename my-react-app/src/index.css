@@ -1,0 +1,31 @@
+.star-wars-bg {
+  background: black;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.star-wars-crawl {
+  position: relative;
+  top: 100px;
+  font-family: "Arial Black", sans-serif;
+  font-size: 2rem;
+  color: yellow;
+  text-align: center;
+  animation: crawl 20s linear forwards;
+  transform-origin: 50% 100%;
+}
+
+@keyframes crawl {
+  0% {
+    top: 100%;
+    transform: rotateX(20deg) translateZ(0);
+  }
+  100% {
+    top: -200%;
+    transform: rotateX(25deg) translateZ(-500px);
+  }
+}
+
